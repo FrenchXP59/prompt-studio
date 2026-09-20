@@ -577,6 +577,8 @@ button.chosen { border-color: var(--violet); background: var(--violet-pale); col
 .context-resource { margin: 16px 0; padding: 17px; border-radius: 12px; background: var(--violet-pale); }
 .context-resource h3 { margin: 5px 0; font-size: 19px; }
 .context-resource p { margin: 0; color: var(--ink-soft); line-height: 1.46; }
+.facilitation-note { margin: 16px 0; padding: 17px; border-left: 3px solid var(--coral); border-radius: 0 10px 10px 0; background: #fff4f2; }
+.facilitation-note p { margin: 0; color: var(--ink); font-size: 14px; font-weight: 800; line-height: 1.46; }
 .resource-list { margin-top: 24px; border-top: 1px solid var(--line); }
 .resource-list a { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 14px; font-weight: 900; text-decoration: none; }
 .resource-list small { display: block; margin-top: 4px; color: var(--ink-soft); font-size: 12px; font-weight: 400; }
@@ -626,12 +628,42 @@ footer a { color: #596780; text-decoration: none; }
 footer a:hover { color: var(--violet); }
 footer b { display: inline-grid; place-items: center; width: 15px; height: 15px; border-radius: 4px; background: #63708a; color: white; font-size: 10px; }
 
+/* Module 7 — optimisation des contenus */
+.scene-nav { max-width: 1220px; margin: -17px auto 17px; padding: 0 32px; display: flex; gap: 7px; flex-wrap: wrap; }
+.scene-nav button { border: 1px solid var(--line); border-radius: 999px; background: white; padding: 7px 11px; color: var(--ink-soft); font-size: 12px; font-weight: 800; }
+.scene-nav button span { margin-right: 6px; color: #8995ab; font-size: 10px; }
+.scene-nav button.active { border-color: var(--violet); background: var(--violet-pale); color: var(--violet); }
+.optimisation-video { margin-top: 27px; max-width: 900px; }
+.video-placeholder { display: grid; min-height: 230px; place-content: center; padding: 28px; border: 1px dashed #7989a8; border-radius: 10px; color: #e2e9f8; text-align: center; }
+.video-placeholder b { font-size: 19px; }
+.video-placeholder p { margin: 8px 0 0; color: #bdc8dc; font-size: 13px; }
+.video-placeholder code { color: white; }
+.compact { padding: 21px; }
+.takeaway { display: flex; gap: 13px; align-items: baseline; margin-top: 18px; padding: 15px 17px; border-left: 4px solid var(--coral); border-radius: 0 11px 11px 0; background: #fff4f2; }
+.takeaway span { flex: 0 0 auto; color: #b75345; font-size: 10px; font-weight: 900; letter-spacing: .12em; }
+.takeaway strong { line-height: 1.43; }
+.sort-legend { display: flex; gap: 16px; margin-bottom: 14px; color: var(--ink-soft); font-size: 12px; font-weight: 800; }
+.sort-legend span { border-left: 3px solid var(--line); padding-left: 7px; }.sort-legend span:nth-child(1) { border-color: var(--teal); }.sort-legend span:nth-child(2) { border-color: var(--gold); }.sort-legend span:nth-child(3) { border-color: var(--coral); }
+.context-board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 17px 0; }
+.context-item, .workflow-card { min-height: 152px; display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--line); border-radius: 12px; background: white; padding: 13px; text-align: left; }
+.context-item small, .workflow-card small { color: var(--coral); font-size: 10px; font-weight: 900; }.context-item b, .workflow-card b { margin: 8px 0; font-size: 14px; line-height: 1.35; }.context-item em, .workflow-card em { margin-top: auto; color: #8995ab; font-size: 11px; font-style: normal; font-weight: 800; }.context-item p, .workflow-card p { margin: 9px 0 0; color: var(--ink-soft); font-size: 12px; line-height: 1.4; }
+.context-item.essentiel { border-color: var(--teal); background: #f0fbfa; }.context-item.utile { border-color: var(--gold); background: #fff9e9; }.context-item.bruit { border-color: var(--coral); background: #fff4f2; }
+.ab-prompts, .ab-versions { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }.ab-prompts .document { min-height: 174px; }.inline-choices { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }.inline-choices button { min-height: 50px; }.micro-note { margin: 14px 0 0; padding: 11px 13px; border-left: 3px solid var(--gold); background: #fff9e9; color: var(--ink-soft); font-size: 13px; line-height: 1.45; }.observed-title { margin: 21px 0 10px; font-size: 17px; }
+.content-sample { margin: 13px 0 23px; padding: 18px; border-radius: 10px; background: var(--ink); color: white; line-height: 1.5; }.criteria-grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }.criteria-grid button { border: 1px solid var(--line); border-radius: 999px; background: white; padding: 9px 12px; color: var(--ink-soft); font-size: 13px; font-weight: 800; }.criteria-grid button.chosen { border-color: var(--violet); color: var(--violet); }.prompt-editor.short { min-height: 145px; margin: 16px 0; }
+.ab-versions article { padding: 23px; border: 1px solid var(--line); border-radius: 16px; background: white; }.ab-versions article:first-child { background: var(--ink); border-color: var(--ink); color: white; }.ab-versions span { display: block; margin-bottom: 14px; color: var(--violet); font-size: 11px; font-weight: 900; letter-spacing: .1em; }.ab-versions article:first-child span { color: var(--gold); }.ab-versions p { margin: 0; font-size: 19px; line-height: 1.5; }
+.bias-debrief { margin-top: 18px; padding: 17px; border-radius: 12px; background: #f6f4ff; }.bias-debrief p { margin: 6px 0 0; color: var(--ink-soft); line-height: 1.5; }
+.workflow-board { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }.workflow-card { min-height: 175px; }.workflow-card.prompt { border-color: var(--teal); background: #f0fbfa; }.workflow-card.workflow { border-color: var(--violet); background: var(--violet-pale); }
+.agentic-line { display: flex; align-items: stretch; gap: 5px; overflow-x: auto; padding: 7px 0 15px; }.agentic-line button { flex: 0 0 170px; min-height: 190px; border: 1px solid var(--line); border-radius: 13px; background: white; padding: 15px; color: var(--ink); text-align: left; }.agentic-line button.active { border-color: var(--violet); background: var(--violet-pale); }.agentic-line small { display: block; color: var(--coral); font-weight: 900; }.agentic-line b { display: block; margin: 17px 0 10px; font-size: 16px; line-height: 1.2; }.agentic-line span { color: var(--ink-soft); font-size: 12px; line-height: 1.4; }.agentic-line i { align-self: center; color: var(--coral); font-size: 20px; font-style: normal; }
+.scenario-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }.scenario-tabs button { border: 1px solid var(--line); border-radius: 12px; background: white; padding: 14px; color: var(--ink); text-align: left; }.scenario-tabs button.active { border-color: var(--violet); background: var(--violet-pale); }.scenario-tabs b, .scenario-tabs span { display: block; }.scenario-tabs b { margin-bottom: 6px; font-size: 14px; }.scenario-tabs span { color: var(--ink-soft); font-size: 12px; line-height: 1.4; }.delegation-flow { margin-top: 16px; padding: 21px; border: 1px solid var(--line); border-radius: 16px; background: white; }.delegation-flow > p { margin: 0 0 17px; color: var(--ink-soft); line-height: 1.45; }.delegation-flow > div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; }.delegation-flow button { min-height: 100px; border: 1px solid var(--line); border-radius: 11px; background: #fbfcff; padding: 11px; text-align: left; }.delegation-flow button.checked { border-color: var(--coral); background: #fff4f2; }.delegation-flow button span { display: block; color: #8995ab; font-size: 10px; font-weight: 800; }.delegation-flow button.checked span { color: #b75345; }.delegation-flow button b { display: block; margin-top: 10px; color: var(--ink); font-size: 13px; }
+.transfer-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }.transfer-inputs { padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: white; }.transfer-inputs .area textarea { min-height: 72px; }.workflow-visual { padding: 21px; border: 1px solid #d8d1f2; border-radius: 16px; background: var(--violet-pale); }.workflow-visual article { padding: 11px 13px; border: 1px solid #d7d1eb; border-radius: 10px; background: #f7f5ff; }.workflow-visual article.filled { border-color: #bfe8e2; background: #f0fbfa; }.workflow-visual small { display: block; margin-bottom: 5px; color: var(--violet); font-size: 10px; font-weight: 900; letter-spacing: .09em; }.workflow-visual b { display: block; font-size: 13px; line-height: 1.38; }.workflow-visual i { display: block; height: 18px; color: var(--violet); font-style: normal; text-align: center; }
+
 @media (max-width: 960px) {
   .mission-grid, .two-col, .iteration-layout, .control-layout, .oral-question { grid-template-columns: 1fr; }
   .source-reminder > div { grid-template-columns: 1fr; }
   .diagnostic-board { grid-template-columns: repeat(2, 1fr); }
   .debrief-grid, .method-grid { grid-template-columns: 1fr 1fr; }
   .v1-card textarea { min-height: 220px; }
+  .context-board { grid-template-columns: repeat(2, 1fr); }.delegation-flow > div { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 680px) {
@@ -650,6 +682,7 @@ footer b { display: inline-grid; place-items: center; width: 15px; height: 15px;
   .action-row, .export-panel { align-items: flex-start; flex-direction: column; }
   .action-row .primary, .export-panel .primary { width: 100%; }
   .drawer { padding: 24px 20px; }
+  .scene-nav { margin-top: -8px; padding-left: 20px; padding-right: 20px; }.ab-prompts, .ab-versions, .scenario-tabs, .transfer-layout { grid-template-columns: 1fr; }.context-board, .workflow-board, .delegation-flow > div { grid-template-columns: 1fr; }.agentic-line { margin-right: -20px; }.agentic-line button { flex-basis: 155px; }
 }
 
 @media print {
@@ -658,4 +691,7 @@ footer b { display: inline-grid; place-items: center; width: 15px; height: 15px;
   .page-grid { max-width: none; padding: 0; }
   .method-section, .export-panel { border-color: #d9d9d9; background: white; color: var(--ink); }
   .export-panel p { color: var(--ink-soft); }
+  .transfer-inputs, .transfer-layout + .export-panel { display: none !important; }
+  .transfer-layout { display: block; }
+  .workflow-visual { border-color: #d9d9d9; background: white; }
 }
