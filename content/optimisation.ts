@@ -1,4 +1,4 @@
-export const optimisationVideoUrl = "";
+export const optimisationVideoUrl = "https://www.youtube.com/embed/U6oIz7PEP00";
 
 export type OptimisationScene =
   | "opening" | "context-sort" | "context-ab" | "criteria" | "criteria-ab"
