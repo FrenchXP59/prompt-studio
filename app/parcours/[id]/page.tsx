@@ -3,7 +3,8 @@ import ClientPage from "./ClientPage";
 export function generateStaticParams() {
   return [
     { id: 'prompt-engineering' },
-    { id: 'optimisation-contenus' }
+    { id: 'optimisation-contenus' },
+    { id: 'agent-immobilier' }
   ];
 }
 
