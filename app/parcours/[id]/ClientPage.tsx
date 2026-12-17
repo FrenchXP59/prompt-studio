@@ -6,6 +6,7 @@ import { Header } from "../../../components/layout/Header";
 import { Footer } from "../../../components/layout/Footer";
 import { PageHeading, Field, Area, FlashCard, Drawer, Quiz, Navigation } from "../../../components/ui";
 import { OptimisationPath } from "../../../components/OptimisationPath";
+import { ImmoPath } from "../../../components/ImmoPath";
 import {
   Step, AppState, emptyApp, migrateSaved, steps,
   sourceFacts, sourceBlock, diagnosticItems, diagnosticDebrief,
@@ -31,6 +32,10 @@ export default function ParcoursPage({ params }: { params: { id: string } }) {
 
   if (id === "prompt-engineering") {
     return <PromptEngineeringPath restart={searchParams.get("restart") === "1"} />;
+  }
+
+  if (id === "agent-immobilier") {
+    return <ImmoPath restart={searchParams.get("restart") === "1"} />;
   }
 
   if (id === "optimisation-contenus") {

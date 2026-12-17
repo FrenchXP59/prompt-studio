@@ -695,3 +695,36 @@ footer b { display: inline-grid; place-items: center; width: 15px; height: 15px;
   .transfer-layout { display: block; }
   .workflow-visual { border-color: #d9d9d9; background: white; }
 }
+
+/* Parcours 3 — agent immobilier */
+.immo-path .fictive { font-size: 12px; font-weight: 700; color: var(--ink-soft); background: var(--violet-pale); border-radius: 999px; padding: 3px 9px; vertical-align: middle; margin-left: 6px; }
+.rocof-mini { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; align-self: center; }
+.rocof-mini div { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.rocof-mini b { font-size: 30px; color: var(--coral); line-height: 1; }
+.rocof-mini span { font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-soft); }
+.immo-list { padding-left: 18px; line-height: 1.7; }
+.rocof-builder { display: grid; gap: 12px; margin: 16px 0; }
+.rocof-row { display: grid; grid-template-columns: 52px 190px 1fr; gap: 14px; align-items: start; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.rocof-row > b { font-size: 34px; color: var(--coral); text-align: center; line-height: 1.1; }
+.rocof-row > span { display: flex; flex-direction: column; gap: 4px; }
+.rocof-row > span small { color: var(--ink-soft); }
+.rocof-row textarea { min-height: 64px; width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 10px; resize: vertical; }
+.immo-path .image-lab > .kicker { display: block; margin-top: 22px; }
+.immo-path .image-lab blockquote { margin: 10px 0; }
+.warning-card { margin: 18px 0; padding: 16px 18px; border-left: 4px solid var(--coral); border-radius: 10px; background: #fff4f2; }
+.warning-card p { margin: 6px 0 0; line-height: 1.5; }
+.immo-sources { margin: 10px 0 0; padding-left: 18px; line-height: 1.7; font-size: 14px; }
+.immo-sources a { color: var(--violet); }
+.check-list { display: grid; gap: 8px; margin: 14px 0; }
+.check-list label { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: white; cursor: pointer; }
+.check-list input { margin-top: 3px; accent-color: var(--violet); }
+.token-board { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+.token-board button { border: 1px solid var(--line); border-radius: 999px; padding: 9px 14px; background: white; color: var(--ink); }
+.token-board button.flagged { border-color: var(--coral); background: #fff4f2; text-decoration: line-through; }
+.debrief-grid article.ok b { color: var(--teal); }
+.debrief-grid article.ko b { color: var(--coral); }
+.timer { font-size: 40px; font-weight: 900; color: var(--violet); align-self: center; font-variant-numeric: tabular-nums; }
+.timer.done { font-size: 20px; color: var(--coral); }
+.fiche-pre { white-space: pre-wrap; font-size: 13px; line-height: 1.5; }
+.library-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 18px; }
+@media (max-width: 760px) { .rocof-row { grid-template-columns: 40px 1fr; } .rocof-row textarea { grid-column: 1 / -1; } .rocof-mini { grid-template-columns: repeat(5, 1fr); } }
